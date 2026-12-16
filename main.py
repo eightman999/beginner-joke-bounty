@@ -1,6 +1,6 @@
 import os
 
-JOKE = "I told my computer I needed a break, and now it keeps showing me Kit Kat ads."
+JOKE = "Beginner status: my jokes are like my first code - they work, nobody knows why, and please do not touch the middle part."
 
 
 def main():
